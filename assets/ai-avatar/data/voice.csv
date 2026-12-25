@@ -1,0 +1,217 @@
+run,session,turn,cold_start,presenter,voice,question,transcript,outcome,onset_ms,joins,gaps_over_10_ms,jaw_minus_onset_ms,first_buffer_fps
+Earlier,1,1,yes,Mia,Heart,When does the museum open?,When does the museum open?,matched,2599.061000,2,0,43.139000,29.902424
+Earlier,1,2,no,Mia,Heart,When does the aquarium open?,When does the Aquarium open?,matched,2841.078333,22,0,27.921667,29.987374
+Earlier,1,3,no,Mia,Heart,Where is the cafe?,Where is the cafe?,matched,1357.172000,1,0,55.128000,29.890898
+Earlier,1,4,no,Mia,Heart,What color is the flag?,What color is the flag?,matched,474.346000,1,0,35.254000,29.381265
+Earlier,1,5,no,Mia,Heart,When does lunch end?,When does launch and,staff prompt,466.614667,3,0,101.685333,29.836683
+Earlier,1,6,no,Mia,Heart,How long is the flight?,How long is the flight?,matched,456.456000,2,0,61.844000,29.883611
+Earlier,1,7,no,Mia,Heart,What is the table made of?,What is the table made of?,matched,504.781333,2,0,45.718667,29.878912
+Earlier,1,8,no,Mia,Heart,What day is the picnic?,What day is the picnic?,matched,475.995333,1,0,25.504667,29.897718
+Earlier,1,9,no,Mia,Heart,How much is the map?,How much is the map?,matched,500.653000,2,0,22.247000,29.953572
+Earlier,1,10,no,Mia,Heart,Where can I leave my coat?,Where can I leave my code?,staff prompt,523.478333,3,0,99.521667,29.907130
+Earlier,1,11,no,Mia,Heart,When does the class start?,When does the class start?,matched,484.419667,1,0,49.880333,29.864822
+Earlier,1,12,no,Mia,Heart,How heavy is the package?,How heavy is the package?,matched,481.333667,2,0,151.966333,29.954280
+Earlier,1,13,no,Mia,Heart,What does the restaurant serve?,What does the rest are answered?,staff prompt,500.515667,3,0,92.584333,29.827316
+Earlier,1,14,no,Mia,Heart,When does the gym open?,When does the gym open?,matched,513.615667,1,0,34.284333,29.995001
+Earlier,1,15,no,Mia,Heart,Where is the reception desk?,Where is the reception desk?,matched,521.700333,2,0,23.299667,29.808597
+Earlier,1,16,no,Mia,Heart,What color is the banner?,What color is the banner?,matched,492.677333,1,0,24.322667,29.865605
+Earlier,1,17,no,Mia,Heart,When does registration end?,When does registration end?,matched,534.068000,2,0,17.332000,29.806259
+Earlier,1,18,no,Mia,Heart,How long is the film?,How long is the film?,matched,489.577333,2,0,28.722667,29.846057
+Earlier,1,19,no,Mia,Heart,What is the bowl made of?,What is the bowl made of?,matched,488.970000,1,0,27.630000,29.982642
+Earlier,1,20,no,Mia,Heart,What day is the race?,What Day is the race?,matched,977.363000,2,0,29.937000,29.163966
+Earlier,1,21,no,Mia,Heart,How much is the sandwich?,How much is the sandwich?,matched,829.459000,2,0,66.641000,29.930687
+Earlier,1,22,no,Mia,Heart,Where can I leave my shoes?,Where can I leave my shoes?,matched,539.131667,2,0,38.668333,30.010003
+Earlier,1,23,no,Mia,Heart,When does the program start?,When does the program start?,matched,769.735667,2,0,180.464333,29.953572
+Earlier,1,24,no,Mia,Heart,How heavy is the computer?,How heavy is the computer?,matched,513.835667,2,0,91.564333,29.822634
+Earlier,1,25,no,Mia,Heart,What does the diner serve?,What does the diner serve?,matched,525.806667,1,0,49.293333,29.907130
+Earlier,1,26,no,Mia,Heart,When does the theater open?,When does the theater open?,matched,521.684333,2,0,12.015667,29.911839
+Earlier,1,27,no,Mia,Heart,Where is the pharmacy?,Where is the pharmacy?,matched,475.227667,2,0,28.572333,29.902424
+Earlier,2,1,yes,Leo,Michael,When does the library open?,When does the library open?,matched,2629.336000,2,0,14.664000,30.104480
+Earlier,2,2,no,Leo,Michael,When does the castle open?,When does the castle open?,matched,2956.423667,25,0,55.776333,30.040643
+Earlier,2,3,no,Leo,Michael,Where is the post office?,Where is the post office?,matched,550.136000,3,0,172.864000,29.892738
+Earlier,2,4,no,Leo,Michael,What color is the car?,What color is the car?,matched,493.407667,1,0,59.292333,29.889781
+Earlier,2,5,no,Leo,Michael,When does breakfast end?,When does breakfast end?,matched,692.236667,2,0,20.563333,28.901734
+Earlier,2,6,no,Leo,Michael,How long is the lesson?,How long is the lesson?,matched,492.658000,3,0,28.442000,29.903254
+Earlier,2,7,no,Leo,Michael,What is the chair made of?,What is the chair made of?,matched,515.298333,2,0,53.601667,29.903254
+Earlier,2,8,no,Leo,Michael,What day is the festival?,What day is the festival?,matched,484.879333,2,0,63.620667,29.798422
+Earlier,2,9,no,Leo,Michael,How much is the guide?,How much is the guide?,matched,453.035667,2,0,34.364333,28.392959
+Earlier,2,10,no,Leo,Michael,Where can I leave my bag?,Where can I leave my bag?,matched,610.615667,3,0,19.984333,29.822926
+Earlier,2,11,no,Leo,Michael,When does the play start?,When does the play start?,matched,475.022667,2,0,47.577333,29.767116
+Earlier,2,12,no,Leo,Michael,How heavy is the box?,How heavy is the box?,matched,477.957000,2,0,23.043000,29.814100
+Earlier,2,13,no,Leo,Michael,What does the kitchen serve?,What does the kitchen serve?,matched,493.570000,2,0,55.830000,29.746282
+Earlier,2,14,no,Leo,Michael,When does the store open?,When does the store open?,matched,504.399333,2,0,55.600667,29.856316
+Earlier,2,15,no,Leo,Michael,Where is the exit?,Where is the exit?,matched,514.813667,2,0,3.586333,29.861233
+Earlier,2,16,no,Leo,Michael,What color is the truck?,What color is the truck?,matched,482.513667,2,0,20.786333,29.895366
+Earlier,2,17,no,Leo,Michael,When does training end?,When does training end?,matched,471.847000,2,0,46.953000,29.821074
+Earlier,2,18,no,Leo,Michael,How long is the break?,How long is the break?,matched,648.342000,2,0,39.658000,29.867463
+Earlier,2,19,no,Leo,Michael,What is the ring made of?,What is the ring made of?,matched,494.097333,2,0,25.502667,29.845178
+Earlier,2,20,no,Leo,Michael,What day is the wedding?,What day is the wedding?,matched,492.015667,2,0,24.584333,29.861233
+Earlier,2,21,no,Leo,Michael,How much is the salad?,How much is the salad?,matched,485.044000,2,0,62.156000,29.789611
+Earlier,2,22,no,Leo,Michael,Where can I leave my keys?,Where can I leave my keys?,matched,630.447000,2,0,34.853000,28.935185
+Earlier,2,23,no,Leo,Michael,When does the rehearsal start?,When does the rehearsal start?,matched,481.983333,2,0,19.116667,28.927861
+Earlier,2,24,no,Leo,Michael,How heavy is the monitor?,How heavy is the monitor?,matched,489.973333,3,0,154.726667,29.876977
+Earlier,2,25,no,Leo,Michael,What does the food truck serve?,What does the food truck serve?,matched,481.084333,2,0,32.015667,29.829795
+Earlier,2,26,no,Leo,Michael,When does the studio open?,When does the studio open?,matched,485.182333,2,0,69.317667,29.871727
+Earlier,2,27,no,Leo,Michael,Where is the garage?,Where is the garage?,matched,469.232667,2,0,33.667333,29.845178
+Earlier,3,1,yes,Mia,Heart,When does the bank open?,When does the bank open?,matched,2643.348000,1,0,15.052000,29.963728
+Earlier,3,2,no,Mia,Heart,When does the zoo open?,When does the zoo open?,matched,2355.899333,22,0,61.700667,30.011057
+Earlier,3,3,no,Mia,Heart,Where is the gift shop?,Where is the gift shop?,matched,1387.148000,2,0,26.252000,29.921260
+Earlier,3,4,no,Mia,Heart,What color is the boat?,What color is the bolt?,staff prompt,510.964000,3,0,91.136000,29.888312
+Earlier,3,5,no,Mia,Heart,When does dinner end?,When does dinner end?,matched,508.712667,1,0,20.087333,29.841370
+Earlier,3,6,no,Mia,Heart,How long is the ride?,How long is the right?,staff prompt,489.445000,3,0,96.555000,29.940120
+Earlier,3,7,no,Mia,Heart,What is the roof made of?,What is the roof made of?,matched,486.974333,2,0,58.425667,29.860129
+Earlier,3,8,no,Mia,Heart,What day is the party?,What day is the party?,matched,474.020667,1,0,166.179333,29.840849
+Earlier,3,9,no,Mia,Heart,How much is the book?,How Much Is The Book?,matched,518.696333,2,0,64.603667,29.855437
+Earlier,3,10,no,Mia,Heart,Where can I leave my umbrella?,Where can I leave my umbrella?,matched,551.147000,2,0,33.753000,29.845797
+Earlier,3,11,no,Mia,Heart,When does the cruise start?,When does the crew start?,staff prompt,488.558000,3,0,91.842000,29.878912
+Earlier,3,12,no,Mia,Heart,How heavy is the bag of rice?,How heavy is the bag of rice?,matched,475.598333,2,0,35.501667,29.822634
+Earlier,3,13,no,Mia,Heart,What does the bakery serve?,What does the bakery serve?,matched,572.919667,1,0,28.680333,29.870561
+Earlier,3,14,no,Mia,Heart,When does the park open?,When does the park open?,matched,927.616667,1,0,28.283333,29.789903
+Earlier,3,15,no,Mia,Heart,Where is the elevator?,Where is the elevator?,matched,522.415667,2,0,14.684333,29.840849
+Earlier,3,16,no,Mia,Heart,What color is the bus?,What color is the bus?,matched,526.010667,1,0,18.389333,29.811196
+Earlier,3,17,no,Mia,Heart,When does afternoon service end?,When does afternoon service end?,matched,485.610667,2,0,96.889333,29.900332
+Earlier,3,18,no,Mia,Heart,How long is the dance class?,How long is the dance class?,matched,470.503333,2,0,27.996667,29.907130
+Earlier,3,19,no,Mia,Heart,What is the desk made of?,What is the desk made of?,matched,466.915667,1,0,54.684333,29.785233
+Earlier,3,20,no,Mia,Heart,What day is the competition?,What Day is the competition?,matched,479.890333,2,0,52.209667,29.864822
+Earlier,3,21,no,Mia,Heart,How much is the coffee?,How much is the coffee?,matched,454.974333,2,0,46.925667,29.877502
+Earlier,3,22,no,Mia,Heart,Where can I leave my bicycle?,Where can I leave my bicycle?,matched,486.120667,2,0,26.579333,29.816134
+Earlier,3,23,no,Mia,Heart,When does the auction start?,When does the auction start?,matched,470.914667,2,0,9.685333,29.831999
+Earlier,3,24,no,Mia,Heart,How heavy is the camera?,How heavy is the camera?,matched,481.790333,2,0,97.909667,29.799247
+Earlier,3,25,no,Mia,Heart,What does the coffee shop serve?,What does the coffee shop serve?,matched,504.081333,2,0,47.218667,29.828486
+Earlier,3,26,no,Mia,Heart,When does the school open?,When does the school open?,matched,505.780333,1,0,45.119667,29.931158
+Earlier,3,27,no,Mia,Heart,Where is the bathroom?,Where is the bathroom?,matched,432.069333,2,0,266.030667,29.874214
+Earlier,4,1,yes,Leo,Michael,When does the market open?,When does the market open?,matched,2444.569000,2,0,14.031000,29.845506
+Earlier,4,2,no,Leo,Michael,When does the palace open?,When does the palace open?,matched,3176.631667,25,0,256.268333,30.008826
+Earlier,4,3,no,Leo,Michael,Where is the bus stop?,Where is the bus stop?,matched,1821.250000,2,0,167.250000,29.884199
+Earlier,4,4,no,Leo,Michael,What color is the sign?,What color is the sign?,matched,493.979333,1,0,58.120667,29.934518
+Earlier,4,5,no,Leo,Michael,When does school practice end?,When does school practice end?,matched,493.857000,2,0,58.243000,29.950083
+Earlier,4,6,no,Leo,Michael,How long is the workshop?,How long is the workshop?,matched,530.258000,2,0,55.142000,29.982363
+Earlier,4,7,no,Leo,Michael,What is the statue made of?,What is the statue made of?,matched,516.283333,2,0,48.616667,29.876977
+Earlier,4,8,no,Leo,Michael,What day is the parade?,What day is the parade?,matched,533.744000,2,0,130.556000,29.929577
+Earlier,4,9,no,Leo,Michael,How much is the poster?,How much is the poster?,matched,496.882333,2,0,149.817667,29.876977
+Earlier,4,10,no,Leo,Michael,Where can I leave my suitcase?,Where can I leave my suitcase?,matched,797.210667,3,0,30.989333,29.900953
+Earlier,4,11,no,Leo,Michael,When does the seminar start?,When does the seminar start?,matched,541.927667,2,0,74.672333,29.829795
+Earlier,4,12,no,Leo,Michael,How heavy is the printer?,How heavy is the printer?,matched,513.011667,2,0,160.388333,29.829795
+Earlier,4,13,no,Leo,Michael,What does the bar serve?,What does the bar serve?,matched,484.709667,2,0,166.390333,29.856316
+Earlier,4,14,no,Leo,Michael,When does the pool open?,When does the pool open?,matched,482.124000,2,0,85.576000,29.756695
+Earlier,4,15,no,Leo,Michael,Where is the waiting room?,Where is the waiting room?,matched,466.548000,2,0,32.252000,29.839612
+Earlier,4,16,no,Leo,Michael,What color is the bike?,What color is the bike?,matched,470.132667,1,0,28.367333,29.819330
+Earlier,4,17,no,Leo,Michael,When does the meeting end?,When does the meeting end?,matched,502.855000,2,0,19.345000,29.871727
+Earlier,4,18,no,Leo,Michael,How long is the trip?,How long is the trip?,matched,712.266000,2,0,40.834000,29.169526
+Earlier,4,19,no,Leo,Michael,What is the bench made of?,What is the bench made of?,matched,503.862000,2,0,27.338000,29.940120
+Earlier,4,20,no,Leo,Michael,What day is the conference?,What day is the conference?,matched,507.124667,2,0,41.475333,29.903254
+Earlier,4,21,no,Leo,Michael,How much is the soup?,How much is the soup?,matched,485.222667,2,0,62.677333,29.784066
+Earlier,4,22,no,Leo,Michael,Where can I leave my backpack?,Where can I leave my backpack?,matched,626.570000,2,0,36.830000,29.928919
+Earlier,4,23,no,Leo,Michael,When does the demonstration start?,When does the demonstration start?,matched,513.879333,3,0,44.420667,29.824561
+Earlier,4,24,no,Leo,Michael,How heavy is the speaker?,How heavy is the speaker?,matched,504.635667,3,0,57.964333,29.778522
+Earlier,4,25,no,Leo,Michael,What does the grill serve?,What does the grill serve?,matched,457.213667,2,0,30.886333,29.897995
+Earlier,4,26,no,Leo,Michael,When does the gallery open?,When does the gallery open?,matched,499.113667,2,0,46.686333,29.897995
+Earlier,4,27,no,Leo,Michael,Where is the ticket office?,Where is the ticket office?,matched,491.932667,3,0,10.467333,29.855989
+Latest,1,1,yes,Mia,Heart,When does the museum open?,When does the museum open?,matched,3035.191333,2,0,42.008667,30.115708
+Latest,1,2,no,Mia,Heart,When does the aquarium open?,When does the Aquarium open?,matched,3692.224667,22,0,21.675333,30.110935
+Latest,1,3,no,Mia,Heart,Where is the cafe?,Where is the cafe?,matched,941.358000,1,0,41.542000,29.913252
+Latest,1,4,no,Mia,Heart,What color is the flag?,What color is the flag?,matched,532.428667,1,0,56.771333,29.791460
+Latest,1,5,no,Mia,Heart,When does lunch end?,When does launch and,staff prompt,903.041000,3,0,97.859000,29.987374
+Latest,1,6,no,Mia,Heart,How long is the flight?,How long is the flight?,matched,483.326667,2,0,64.473333,29.780564
+Latest,1,7,no,Mia,Heart,What is the table made of?,What is the table made of?,matched,554.834667,2,0,44.565333,29.954280
+Latest,1,8,no,Mia,Heart,What day is the picnic?,What day is the picnic?,matched,514.213667,1,0,25.986333,29.813275
+Latest,1,9,no,Mia,Heart,How much is the map?,How much is the map?,matched,519.938000,2,0,30.262000,29.775897
+Latest,1,10,no,Mia,Heart,Where can I leave my coat?,Where can I leave my code?,staff prompt,1101.974333,3,0,97.225667,29.817954
+Latest,1,11,no,Mia,Heart,When does the class start?,When does the class start?,matched,536.571333,1,0,39.228667,29.819591
+Latest,1,12,no,Mia,Heart,How heavy is the package?,How heavy is the package?,matched,987.312667,2,0,158.687333,29.921260
+Latest,1,13,no,Mia,Heart,What does the restaurant serve?,What does the rest are answered?,staff prompt,942.305333,3,0,95.794667,29.817954
+Latest,1,14,no,Mia,Heart,When does the gym open?,When does the gym open?,matched,560.099333,1,0,47.900667,29.944838
+Latest,1,15,no,Mia,Heart,Where is the reception desk?,Where is the reception desk?,matched,763.492333,2,0,42.707667,29.801325
+Latest,1,16,no,Mia,Heart,What color is the banner?,What color is the banner?,matched,549.299333,1,0,24.300667,29.865605
+Latest,1,17,no,Mia,Heart,When does registration end?,When does registration end?,matched,551.721667,2,0,29.578333,29.915240
+Latest,1,18,no,Mia,Heart,How long is the film?,How long is the film?,matched,1138.349000,2,0,36.351000,30.011057
+Latest,1,19,no,Mia,Heart,What is the bowl made of?,What is the bowl made of?,matched,832.196333,1,0,20.803667,28.666985
+Latest,1,20,no,Mia,Heart,What day is the race?,What Day is the race?,matched,1146.547000,2,0,32.253000,29.093260
+Latest,1,21,no,Mia,Heart,How much is the sandwich?,How much is the sandwich?,matched,1272.280333,2,0,43.419667,29.154519
+Latest,1,22,no,Mia,Heart,Where can I leave my shoes?,Where can I leave my shoes?,matched,1863.927000,2,0,13.573000,29.035013
+Latest,1,23,no,Mia,Heart,When does the program start?,When does the program start?,matched,2058.080333,2,0,184.219667,29.088559
+Latest,1,24,no,Mia,Heart,How heavy is the computer?,How heavy is the computer?,matched,892.600333,2,0,92.699667,29.841370
+Latest,1,25,no,Mia,Heart,What does the diner serve?,What does the diner serve?,matched,541.897667,1,0,29.202333,29.796391
+Latest,1,26,no,Mia,Heart,When does the theater open?,When does the theater open?,matched,663.308667,2,0,15.891333,29.864822
+Latest,1,27,no,Mia,Heart,Where is the pharmacy?,Where is the pharmacy?,matched,525.516667,2,0,36.683333,29.900332
+Latest,2,1,yes,Leo,Michael,When does the library open?,When does the library open?,matched,7711.130667,2,0,22.369333,31.865042
+Latest,2,2,no,Leo,Michael,When does the castle open?,When does the castle open?,matched,7636.041000,25,0,40.159000,31.169784
+Latest,2,3,no,Leo,Michael,Where is the post office?,Where is the post office?,matched,2499.144000,3,0,172.656000,30.014124
+Latest,2,4,no,Leo,Michael,What color is the car?,What color is the car?,matched,1882.532667,1,0,66.867333,29.798422
+Latest,2,5,no,Leo,Michael,When does breakfast end?,When does breakfast end?,matched,874.259000,2,0,32.041000,29.867463
+Latest,2,6,no,Leo,Michael,How long is the lesson?,How long is the lesson?,matched,1270.288333,3,0,37.511667,30.948480
+Latest,2,7,no,Leo,Michael,What is the chair made of?,What is the chair made of?,matched,2463.900333,2,0,55.499667,28.938325
+Latest,2,8,no,Leo,Michael,What day is the festival?,What day is the festival?,matched,3365.925667,2,0,61.374333,29.897995
+Latest,2,9,no,Leo,Michael,How much is the guide?,How much is the guide?,matched,2270.397333,2,0,55.102667,29.822926
+Latest,2,10,no,Leo,Michael,Where can I leave my bag?,Where can I leave my bag?,matched,2296.705667,3,0,34.694333,29.934145
+Latest,2,11,no,Leo,Michael,When does the play start?,When does the play start?,matched,1399.631000,2,0,47.269000,29.074739
+Latest,2,12,no,Leo,Michael,How heavy is the box?,How heavy is the box?,matched,750.114667,2,0,138.585333,29.745306
+Latest,2,13,no,Leo,Michael,What does the kitchen serve?,What does the kitchen serve?,matched,713.488333,2,0,58.111667,29.822926
+Latest,2,14,no,Leo,Michael,When does the store open?,When does the store open?,matched,763.663000,2,0,43.137000,28.886081
+Latest,2,15,no,Leo,Michael,Where is the exit?,Where is the exit?,matched,1269.302667,2,0,25.297333,30.007502
+Latest,2,16,no,Leo,Michael,What color is the truck?,What color is the truck?,matched,2852.516667,2,0,16.383333,29.885439
+Latest,2,17,no,Leo,Michael,When does training end?,When does training end?,matched,790.395333,2,0,46.504667,29.816134
+Latest,2,18,no,Leo,Michael,How long is the break?,How long is the break?,matched,794.300667,2,0,56.599333,29.982363
+Latest,2,19,no,Leo,Michael,What is the ring made of?,What is the ring made of?,matched,2026.479333,2,0,30.120667,29.629630
+Latest,2,20,no,Leo,Michael,What day is the wedding?,What day is the wedding?,matched,2684.007667,2,0,30.792333,29.427993
+Latest,2,21,no,Leo,Michael,How much is the salad?,How much is the salad?,matched,3176.735000,2,0,81.165000,30.003530
+Latest,2,22,no,Leo,Michael,Where can I leave my keys?,Where can I leave my keys?,matched,2429.660333,2,0,35.039667,29.867463
+Latest,2,23,no,Leo,Michael,When does the rehearsal start?,When does the rehearsal start?,matched,9230.142000,2,0,13.558000,30.270655
+Latest,2,24,no,Leo,Michael,How heavy is the monitor?,How heavy is the monitor?,matched,3109.723667,3,0,140.176333,30.035667
+Latest,2,25,no,Leo,Michael,What does the food truck serve?,What does the food truck serve?,matched,2797.692333,2,0,20.407667,29.955947
+Latest,2,26,no,Leo,Michael,When does the studio open?,When does the studio open?,matched,2111.215667,2,0,49.584333,29.798422
+Latest,2,27,no,Leo,Michael,Where is the garage?,Where is the garage?,matched,971.716667,2,0,44.783333,29.750837
+Latest,3,1,yes,Mia,Heart,When does the bank open?,When does the bank open?,matched,4076.401333,1,0,47.098667,23.551578
+Latest,3,2,no,Mia,Heart,When does the zoo open?,When does the zoo open?,matched,7466.416667,22,0,53.283333,31.215858
+Latest,3,3,no,Mia,Heart,Where is the gift shop?,Where is the gift shop?,matched,2626.550000,2,0,39.350000,30.804150
+Latest,3,4,no,Mia,Heart,What color is the boat?,What color is the bolt?,staff prompt,1243.779333,3,0,97.520667,29.850746
+Latest,3,5,no,Mia,Heart,When does dinner end?,When does dinner end?,matched,2274.817667,1,0,44.382333,25.689330
+Latest,3,6,no,Mia,Heart,How long is the ride?,How long is the right?,staff prompt,3371.175333,3,0,102.324667,29.902424
+Latest,3,7,no,Mia,Heart,What is the roof made of?,What is the roof made of?,matched,3338.880333,2,0,54.619667,29.827316
+Latest,3,8,no,Mia,Heart,What day is the party?,What day is the party?,matched,1915.990333,1,0,154.609667,30.015798
+Latest,3,9,no,Mia,Heart,How much is the book?,How Much Is The Book?,matched,1695.922667,2,0,66.177333,29.822634
+Latest,3,10,no,Mia,Heart,Where can I leave my umbrella?,Where can I leave my umbrella?,matched,867.499333,2,0,26.400667,29.836683
+Latest,3,11,no,Mia,Heart,When does the cruise start?,When does the crew start?,staff prompt,939.394333,3,0,103.605667,29.883611
+Latest,3,12,no,Mia,Heart,How heavy is the bag of rice?,How heavy is the bag of rice?,matched,3249.659000,2,0,38.441000,29.944838
+Latest,3,13,no,Mia,Heart,What does the bakery serve?,What does the bakery serve?,matched,3217.796333,1,0,18.503667,29.831999
+Latest,3,14,no,Mia,Heart,When does the park open?,When does the park open?,matched,785.769333,1,0,27.630667,29.864822
+Latest,3,15,no,Mia,Heart,Where is the elevator?,Where is the elevator?,matched,531.701333,2,0,3.298667,29.860129
+Latest,3,16,no,Mia,Heart,What color is the bus?,What color is the bus?,matched,486.883333,1,0,44.416667,29.737320
+Latest,3,17,no,Mia,Heart,When does afternoon service end?,When does afternoon service end?,matched,526.346000,2,0,125.154000,29.830958
+Latest,3,18,no,Mia,Heart,How long is the dance class?,How long is the dance class?,matched,468.962000,2,0,22.938000,29.940120
+Latest,3,19,no,Mia,Heart,What is the desk made of?,What is the desk made of?,matched,730.645000,1,0,65.255000,29.717682
+Latest,3,20,no,Mia,Heart,What day is the competition?,What Day is the competition?,matched,511.682333,2,0,50.317667,29.757244
+Latest,3,21,no,Mia,Heart,How much is the coffee?,How much is the coffee?,matched,489.690333,2,0,28.809667,29.785233
+Latest,3,22,no,Mia,Heart,Where can I leave my bicycle?,Where can I leave my bicycle?,matched,486.967000,2,0,30.733000,29.925187
+Latest,3,23,no,Mia,Heart,When does the auction start?,When does the auction start?,matched,470.546000,2,0,13.954000,29.781602
+Latest,3,24,no,Mia,Heart,How heavy is the camera?,How heavy is the camera?,matched,460.182333,2,0,105.717667,29.766567
+Latest,3,25,no,Mia,Heart,What does the coffee shop serve?,What does the coffee shop serve?,matched,509.999333,2,0,55.900667,30.011057
+Latest,3,26,no,Mia,Heart,When does the school open?,When does the school open?,matched,812.196333,1,0,55.503667,29.881966
+Latest,3,27,no,Mia,Heart,Where is the bathroom?,Where is the bathroom?,matched,1015.350000,2,0,263.050000,29.827316
+Latest,4,1,yes,Leo,Michael,When does the market open?,When does the market open?,matched,2794.450000,2,0,25.350000,29.835030
+Latest,4,2,no,Leo,Michael,When does the palace open?,When does the palace open?,matched,4322.266000,25,0,239.334000,30.013131
+Latest,4,3,no,Leo,Michael,Where is the bus stop?,Where is the bus stop?,matched,1798.213667,2,0,5.186333,29.850746
+Latest,4,4,no,Leo,Michael,What color is the sign?,What color is the sign?,matched,452.098333,1,0,56.101667,29.834048
+Latest,4,5,no,Leo,Michael,When does school practice end?,When does school practice end?,matched,501.265333,2,0,45.634667,29.840849
+Latest,4,6,no,Leo,Michael,How long is the workshop?,How long is the workshop?,matched,661.788333,2,0,49.111667,29.798422
+Latest,4,7,no,Leo,Michael,What is the statue made of?,What is the statue made of?,matched,547.232667,2,0,54.867333,29.803647
+Latest,4,8,no,Leo,Michael,What day is the parade?,What day is the parade?,matched,478.549000,2,0,134.051000,29.817369
+Latest,4,9,no,Leo,Michael,How much is the poster?,How much is the poster?,matched,449.402333,2,0,151.297667,29.808873
+Latest,4,10,no,Leo,Michael,Where can I leave my suitcase?,Where can I leave my suitcase?,matched,757.916667,3,0,36.983333,29.832936
+Latest,4,11,no,Leo,Michael,When does the seminar start?,When does the seminar start?,matched,484.856000,2,0,49.844000,29.979389
+Latest,4,12,no,Leo,Michael,How heavy is the printer?,How heavy is the printer?,matched,459.748000,2,0,170.652000,29.767442
+Latest,4,13,no,Leo,Michael,What does the bar serve?,What does the bar serve?,matched,453.650000,2,0,170.450000,29.789611
+Latest,4,14,no,Leo,Michael,When does the pool open?,When does the pool open?,matched,643.546000,2,0,84.654000,29.824561
+Latest,4,15,no,Leo,Michael,Where is the waiting room?,Where is the waiting room?,matched,433.880333,2,0,46.819667,29.793200
+Latest,4,16,no,Leo,Michael,What color is the bike?,What color is the bike?,matched,5641.277333,1,0,12.122667,31.244257
+Latest,4,17,no,Leo,Michael,When does the meeting end?,When does the meeting end?,matched,1811.014667,2,0,176.385333,29.767442
+Latest,4,18,no,Leo,Michael,How long is the trip?,How long is the trip?,matched,1010.179333,2,0,29.220667,29.850746
+Latest,4,19,no,Leo,Michael,What is the bench made of?,What is the bench made of?,matched,711.813667,2,0,16.986333,29.734250
+Latest,4,20,no,Leo,Michael,What day is the conference?,What day is the conference?,matched,758.147000,2,0,39.553000,29.798422
+Latest,4,21,no,Leo,Michael,How much is the soup?,How much is the soup?,matched,1681.601333,2,0,71.098667,29.924309
+Latest,4,22,no,Leo,Michael,Where can I leave my backpack?,Where can I leave my backpack?,matched,3110.947000,2,0,22.353000,29.928919
+Latest,4,23,no,Leo,Michael,When does the demonstration start?,When does the demonstration start?,matched,4217.262000,3,0,49.738000,29.882229
+Latest,4,24,no,Leo,Michael,How heavy is the speaker?,How heavy is the speaker?,matched,3049.395333,3,0,77.904667,29.903254
+Latest,4,25,no,Leo,Michael,What does the grill serve?,What does the grill serve?,matched,1541.567000,2,0,38.333000,29.895366
+Latest,4,26,no,Leo,Michael,When does the gallery open?,When does the gallery open?,matched,2145.797667,2,0,21.802333,29.803647
+Latest,4,27,no,Leo,Michael,Where is the ticket office?,Where is the ticket office?,matched,1508.515667,3,0,28.184333,29.845178
