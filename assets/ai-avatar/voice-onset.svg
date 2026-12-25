@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 534" width="1120" height="534" role="img" aria-labelledby="title desc">
+<title id="title">Time to first sound across two runs of 108 synthetic voice turns</title>
+<desc id="desc">The earlier run had 97 turns under a second and the latest had 55. All eight cold starts took at least a second. Each row is one session of 27 turns.</desc>
+<rect width="1120" height="534" rx="20" fill="#F5F8FA"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122D40">
+<text x="32" y="45" font-size="28" font-weight="700" fill="#122D40" text-anchor="start">Time to first sound</text>
+<circle cx="651" cy="37" r="8.6" fill="#00766D"/>
+<text x="671" y="44" font-size="19" font-weight="600" fill="#00766D" text-anchor="start">Under 1 second</text>
+<path d="M872 28l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5"/>
+<text x="892" y="44" font-size="19" font-weight="600" fill="#B3491C" text-anchor="start">1 second or longer</text>
+<path d="M32 68H1088 M32 287H1088" stroke="#CAD7DD" stroke-width="1.5"/>
+<rect x="151" y="83" width="30" height="181" fill="#DDE7EF" rx="9"/>
+<text x="32" y="104" font-size="20" font-weight="700" fill="#122D40" text-anchor="start">Earlier run</text>
+<text x="166" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">1</text>
+<text x="196.2" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">2</text>
+<text x="226.4" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">3</text>
+<text x="256.6" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">4</text>
+<text x="286.8" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">5</text>
+<text x="317" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">6</text>
+<text x="347.2" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">7</text>
+<text x="377.4" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">8</text>
+<text x="407.6" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">9</text>
+<text x="437.8" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">10</text>
+<text x="468" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">11</text>
+<text x="498.2" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">12</text>
+<text x="528.4" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">13</text>
+<text x="558.5999999999999" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">14</text>
+<text x="588.8" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">15</text>
+<text x="619" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">16</text>
+<text x="649.2" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">17</text>
+<text x="679.4" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">18</text>
+<text x="709.6" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">19</text>
+<text x="739.8" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">20</text>
+<text x="770" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">21</text>
+<text x="800.1999999999999" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">22</text>
+<text x="830.4" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">23</text>
+<text x="860.6" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">24</text>
+<text x="890.8" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">25</text>
+<text x="921" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">26</text>
+<text x="951.1999999999999" y="104" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">27</text>
+<text x="1086" y="104" font-size="17" font-weight="700" fill="#486274" text-anchor="end">Under 1 s</text>
+<text x="32" y="144" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 1</text>
+<path d="M166 129l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-1-1"/>
+<path d="M196.2 129l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-1-2"/>
+<path d="M226.4 129l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-1-3"/>
+<circle cx="256.6" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-4"/>
+<circle cx="286.8" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-5"/>
+<circle cx="317" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-6"/>
+<circle cx="347.2" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-7"/>
+<circle cx="377.4" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-8"/>
+<circle cx="407.6" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-9"/>
+<circle cx="437.8" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-10"/>
+<circle cx="468" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-11"/>
+<circle cx="498.2" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-12"/>
+<circle cx="528.4" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-13"/>
+<circle cx="558.6" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-14"/>
+<circle cx="588.8" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-15"/>
+<circle cx="619" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-16"/>
+<circle cx="649.2" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-17"/>
+<circle cx="679.4" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-18"/>
+<circle cx="709.6" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-19"/>
+<circle cx="739.8" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-20"/>
+<circle cx="770" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-21"/>
+<circle cx="800.2" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-22"/>
+<circle cx="830.4" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-23"/>
+<circle cx="860.6" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-24"/>
+<circle cx="890.8" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-25"/>
+<circle cx="921" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-26"/>
+<circle cx="951.2" cy="138" r="8.6" fill="#00766D" data-id="Earlier-1-27"/>
+<text x="1082" y="144" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">24 / 27</text>
+<text x="32" y="180" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 2</text>
+<path d="M166 165l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-2-1"/>
+<path d="M196.2 165l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-2-2"/>
+<circle cx="226.4" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-3"/>
+<circle cx="256.6" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-4"/>
+<circle cx="286.8" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-5"/>
+<circle cx="317" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-6"/>
+<circle cx="347.2" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-7"/>
+<circle cx="377.4" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-8"/>
+<circle cx="407.6" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-9"/>
+<circle cx="437.8" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-10"/>
+<circle cx="468" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-11"/>
+<circle cx="498.2" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-12"/>
+<circle cx="528.4" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-13"/>
+<circle cx="558.6" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-14"/>
+<circle cx="588.8" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-15"/>
+<circle cx="619" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-16"/>
+<circle cx="649.2" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-17"/>
+<circle cx="679.4" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-18"/>
+<circle cx="709.6" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-19"/>
+<circle cx="739.8" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-20"/>
+<circle cx="770" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-21"/>
+<circle cx="800.2" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-22"/>
+<circle cx="830.4" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-23"/>
+<circle cx="860.6" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-24"/>
+<circle cx="890.8" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-25"/>
+<circle cx="921" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-26"/>
+<circle cx="951.2" cy="174" r="8.6" fill="#00766D" data-id="Earlier-2-27"/>
+<text x="1082" y="180" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">25 / 27</text>
+<text x="32" y="216" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 3</text>
+<path d="M166 201l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-3-1"/>
+<path d="M196.2 201l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-3-2"/>
+<path d="M226.4 201l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-3-3"/>
+<circle cx="256.6" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-4"/>
+<circle cx="286.8" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-5"/>
+<circle cx="317" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-6"/>
+<circle cx="347.2" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-7"/>
+<circle cx="377.4" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-8"/>
+<circle cx="407.6" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-9"/>
+<circle cx="437.8" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-10"/>
+<circle cx="468" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-11"/>
+<circle cx="498.2" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-12"/>
+<circle cx="528.4" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-13"/>
+<circle cx="558.6" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-14"/>
+<circle cx="588.8" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-15"/>
+<circle cx="619" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-16"/>
+<circle cx="649.2" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-17"/>
+<circle cx="679.4" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-18"/>
+<circle cx="709.6" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-19"/>
+<circle cx="739.8" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-20"/>
+<circle cx="770" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-21"/>
+<circle cx="800.2" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-22"/>
+<circle cx="830.4" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-23"/>
+<circle cx="860.6" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-24"/>
+<circle cx="890.8" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-25"/>
+<circle cx="921" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-26"/>
+<circle cx="951.2" cy="210" r="8.6" fill="#00766D" data-id="Earlier-3-27"/>
+<text x="1082" y="216" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">24 / 27</text>
+<text x="32" y="252" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 4</text>
+<path d="M166 237l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-4-1"/>
+<path d="M196.2 237l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-4-2"/>
+<path d="M226.4 237l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Earlier-4-3"/>
+<circle cx="256.6" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-4"/>
+<circle cx="286.8" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-5"/>
+<circle cx="317" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-6"/>
+<circle cx="347.2" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-7"/>
+<circle cx="377.4" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-8"/>
+<circle cx="407.6" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-9"/>
+<circle cx="437.8" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-10"/>
+<circle cx="468" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-11"/>
+<circle cx="498.2" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-12"/>
+<circle cx="528.4" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-13"/>
+<circle cx="558.6" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-14"/>
+<circle cx="588.8" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-15"/>
+<circle cx="619" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-16"/>
+<circle cx="649.2" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-17"/>
+<circle cx="679.4" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-18"/>
+<circle cx="709.6" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-19"/>
+<circle cx="739.8" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-20"/>
+<circle cx="770" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-21"/>
+<circle cx="800.2" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-22"/>
+<circle cx="830.4" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-23"/>
+<circle cx="860.6" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-24"/>
+<circle cx="890.8" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-25"/>
+<circle cx="921" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-26"/>
+<circle cx="951.2" cy="246" r="8.6" fill="#00766D" data-id="Earlier-4-27"/>
+<text x="1082" y="252" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">24 / 27</text>
+<rect x="151" y="301" width="30" height="181" fill="#DDE7EF" rx="9"/>
+<text x="32" y="322" font-size="20" font-weight="700" fill="#122D40" text-anchor="start">Latest run</text>
+<text x="166" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">1</text>
+<text x="196.2" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">2</text>
+<text x="226.4" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">3</text>
+<text x="256.6" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">4</text>
+<text x="286.8" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">5</text>
+<text x="317" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">6</text>
+<text x="347.2" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">7</text>
+<text x="377.4" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">8</text>
+<text x="407.6" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">9</text>
+<text x="437.8" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">10</text>
+<text x="468" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">11</text>
+<text x="498.2" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">12</text>
+<text x="528.4" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">13</text>
+<text x="558.5999999999999" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">14</text>
+<text x="588.8" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">15</text>
+<text x="619" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">16</text>
+<text x="649.2" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">17</text>
+<text x="679.4" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">18</text>
+<text x="709.6" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">19</text>
+<text x="739.8" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">20</text>
+<text x="770" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">21</text>
+<text x="800.1999999999999" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">22</text>
+<text x="830.4" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">23</text>
+<text x="860.6" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">24</text>
+<text x="890.8" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">25</text>
+<text x="921" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">26</text>
+<text x="951.1999999999999" y="322" font-size="16" font-weight="600" fill="#486274" text-anchor="middle">27</text>
+<text x="1086" y="322" font-size="17" font-weight="700" fill="#486274" text-anchor="end">Under 1 s</text>
+<text x="32" y="362" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 1</text>
+<path d="M166 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-1"/>
+<path d="M196.2 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-2"/>
+<circle cx="226.4" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-3"/>
+<circle cx="256.6" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-4"/>
+<circle cx="286.8" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-5"/>
+<circle cx="317" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-6"/>
+<circle cx="347.2" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-7"/>
+<circle cx="377.4" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-8"/>
+<circle cx="407.6" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-9"/>
+<path d="M437.8 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-10"/>
+<circle cx="468" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-11"/>
+<circle cx="498.2" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-12"/>
+<circle cx="528.4" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-13"/>
+<circle cx="558.6" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-14"/>
+<circle cx="588.8" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-15"/>
+<circle cx="619" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-16"/>
+<circle cx="649.2" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-17"/>
+<path d="M679.4 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-18"/>
+<circle cx="709.6" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-19"/>
+<path d="M739.8 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-20"/>
+<path d="M770 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-21"/>
+<path d="M800.2 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-22"/>
+<path d="M830.4 347l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-1-23"/>
+<circle cx="860.6" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-24"/>
+<circle cx="890.8" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-25"/>
+<circle cx="921" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-26"/>
+<circle cx="951.2" cy="356" r="8.6" fill="#00766D" data-id="Latest-1-27"/>
+<text x="1082" y="362" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">19 / 27</text>
+<text x="32" y="398" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 2</text>
+<path d="M166 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-1"/>
+<path d="M196.2 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-2"/>
+<path d="M226.4 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-3"/>
+<path d="M256.6 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-4"/>
+<circle cx="286.8" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-5"/>
+<path d="M317 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-6"/>
+<path d="M347.2 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-7"/>
+<path d="M377.4 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-8"/>
+<path d="M407.6 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-9"/>
+<path d="M437.8 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-10"/>
+<path d="M468 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-11"/>
+<circle cx="498.2" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-12"/>
+<circle cx="528.4" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-13"/>
+<circle cx="558.6" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-14"/>
+<path d="M588.8 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-15"/>
+<path d="M619 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-16"/>
+<circle cx="649.2" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-17"/>
+<circle cx="679.4" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-18"/>
+<path d="M709.6 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-19"/>
+<path d="M739.8 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-20"/>
+<path d="M770 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-21"/>
+<path d="M800.2 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-22"/>
+<path d="M830.4 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-23"/>
+<path d="M860.6 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-24"/>
+<path d="M890.8 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-25"/>
+<path d="M921 383l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-2-26"/>
+<circle cx="951.2" cy="392" r="8.6" fill="#00766D" data-id="Latest-2-27"/>
+<text x="1082" y="398" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">7 / 27</text>
+<text x="32" y="434" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 3</text>
+<path d="M166 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-1"/>
+<path d="M196.2 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-2"/>
+<path d="M226.4 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-3"/>
+<path d="M256.6 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-4"/>
+<path d="M286.8 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-5"/>
+<path d="M317 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-6"/>
+<path d="M347.2 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-7"/>
+<path d="M377.4 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-8"/>
+<path d="M407.6 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-9"/>
+<circle cx="437.8" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-10"/>
+<circle cx="468" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-11"/>
+<path d="M498.2 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-12"/>
+<path d="M528.4 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-13"/>
+<circle cx="558.6" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-14"/>
+<circle cx="588.8" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-15"/>
+<circle cx="619" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-16"/>
+<circle cx="649.2" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-17"/>
+<circle cx="679.4" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-18"/>
+<circle cx="709.6" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-19"/>
+<circle cx="739.8" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-20"/>
+<circle cx="770" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-21"/>
+<circle cx="800.2" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-22"/>
+<circle cx="830.4" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-23"/>
+<circle cx="860.6" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-24"/>
+<circle cx="890.8" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-25"/>
+<circle cx="921" cy="428" r="8.6" fill="#00766D" data-id="Latest-3-26"/>
+<path d="M951.2 419l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-3-27"/>
+<text x="1082" y="434" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">15 / 27</text>
+<text x="32" y="470" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Session 4</text>
+<path d="M166 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-1"/>
+<path d="M196.2 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-2"/>
+<path d="M226.4 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-3"/>
+<circle cx="256.6" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-4"/>
+<circle cx="286.8" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-5"/>
+<circle cx="317" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-6"/>
+<circle cx="347.2" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-7"/>
+<circle cx="377.4" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-8"/>
+<circle cx="407.6" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-9"/>
+<circle cx="437.8" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-10"/>
+<circle cx="468" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-11"/>
+<circle cx="498.2" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-12"/>
+<circle cx="528.4" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-13"/>
+<circle cx="558.6" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-14"/>
+<circle cx="588.8" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-15"/>
+<path d="M619 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-16"/>
+<path d="M649.2 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-17"/>
+<path d="M679.4 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-18"/>
+<circle cx="709.6" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-19"/>
+<circle cx="739.8" cy="464" r="8.6" fill="#00766D" data-id="Latest-4-20"/>
+<path d="M770 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-21"/>
+<path d="M800.2 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-22"/>
+<path d="M830.4 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-23"/>
+<path d="M860.6 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-24"/>
+<path d="M890.8 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-25"/>
+<path d="M921 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-26"/>
+<path d="M951.2 455l9 9-9 9-9-9Z" fill="#FFE4CE" stroke="#B3491C" stroke-width="2.5" data-id="Latest-4-27"/>
+<text x="1082" y="470" font-size="19" font-weight="700" fill="#122D40" text-anchor="end">14 / 27</text>
+<text x="32" y="513" font-size="18" font-weight="400" fill="#486274" text-anchor="start">Read left to right. Each row starts with an empty model cache and contains 27 turns.</text>
+</g></svg>
